@@ -1,0 +1,181 @@
+/* General */
+
+body{
+    margin: 0;
+}
+
+h2 {
+    font-family: Montserrat;
+    font-weight: normal;
+    color: #66BFBF;
+    text-align: center;
+    font-size: 1.3em;
+}
+
+h3, h4, h5, h6{
+    font-family: Montserrat;
+    color: #11999E;
+}
+
+/* banner */
+
+h1.banner {
+    font-family: Sacramento;
+    font-size: 3em;
+    color: #66BFBF;
+}
+
+.banner {
+    background-color: #E4F9F5;
+    text-align: center;
+}
+
+span {
+    text-decoration: underline;
+}
+
+img.mountain{
+    width: 25em;
+    display: block;
+    margin: auto;
+}
+
+img.uppercloud{
+    display: block;
+    padding-top: 40px;
+    margin-left: auto;
+    margin-right: 220px;
+    width: 7em;
+
+} 
+
+img.lowercloud{
+    display: block;
+    padding-top: 40px;
+    margin-left: 150px;
+    margin-right: auto;
+    width: 7em;
+} 
+
+/* Main */
+
+main{
+    color: #40514E;
+    font-family: Merriweather;
+}
+
+main p{
+    font-size: 13px;
+    margin: 30px;
+}
+
+.helloSection p {
+    text-align: center;
+}
+
+.helloSection img{
+    display: block;
+    padding-top: 50px;
+    width: 8em;
+    margin: auto;
+}
+
+.skills{
+    width: 50%;
+    margin: auto;
+    /* justify-content: center; */
+}
+
+.skills div{
+    justify-content: center; 
+}
+
+.skills p{
+    margin: 0;
+    line-height: 2;
+    font-size: 11.5px;
+}
+
+.skills img{
+    margin: 32px 12px;
+}
+
+.developGIF{
+    width: 11em;
+    height: 6em;
+}
+
+.designContainer{
+    display:flex;
+    margin-top: 50px;
+}
+
+.debugGIF{
+    width: 12em;
+    height: 8em;
+}
+
+.debugContainer{
+    display: flex;
+}
+
+.getInTouch{
+    text-align: center;
+}
+
+.getInTouch p{
+    width: 35%;
+    line-height: 2;
+    margin: auto;
+}
+
+input{
+    background-color: #11cdd4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Montserrat;
+    margin-top: 30px;;
+    margin-bottom: 60px;
+    padding: 7px 10px;
+}
+
+input:hover{
+    background-color: #30e3cb;
+}
+
+hr{
+    border: none;
+    border-top: 5px dotted #EAF6F6;
+    margin: 80px auto;
+    width: 70px;
+}
+
+/* Footer */
+
+footer{
+    background-color: #66BFBF;
+    font-family: Montserrat;
+    color: #EAF6F6;
+    text-align: center;
+    padding: 25px;
+}
+
+ul{
+    font-size: 10px;
+    color: #11999E;
+    display: flex;
+    justify-content: center; 
+    padding: 0;
+    gap: 5px;
+}
+
+li{
+    margin: 10px;
+    display: inline-block;
+}
+
+footer p {
+    font-size: 8px;
+}

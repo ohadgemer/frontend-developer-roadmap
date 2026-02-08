@@ -5,25 +5,67 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title> Personal Site Challenge </title>
         <!-- Font Import -->
-        <!-- <link href="https://fonts.googleapis.com/css?family=Merriweather|Montserrat|Sacramento" rel="stylesheet"> -->
+        <link href="https://fonts.googleapis.com/css?family=Merriweather|Montserrat|Sacramento" rel="stylesheet">
         <!-- CSS Files -->
+         <link rel="stylesheet" href="style.css">
     </head>
+    
     <body>
-        I'm a Dev Club Member.
-        a programmer 
-        Hello.
-        I am a Web Developer.And I ❤️ to code
-        My Skills.
-        Design & Development
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis illum autem harum molestiae necessitatibus impedit placeat, rem consectetur provident. Ex laudantium odit fugit quo aliquam corporis nulla quaerat quas incidunt?
-        Debugging
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis illum autem harum molestiae necessitatibus impedit placeat, rem consectetur provident. Ex laudantium odit fugit quo aliquam corporis nulla quaerat quas incidunt?
-        Get In Touch
-        If you love coding as much as I do.
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci consectetur quisquam deleniti, molestiae reiciendis atque hic blanditiis suscipit voluptates harum ducimus, rerum alias! Quos cum, sequi molestiae itaque id sunt!
-        LinkedIn
-        Twitter
-        Website
-        © DevClub
+        <section class="banner">
+            <img src="asset/cloud.png" alt="cloud image" class="uppercloud">
+            <h1 class="banner">I'm a Dev Club Member.</h1>
+            <h2 class="banner">a <span>prog</span>rammer</h2>
+            <img src="asset/cloud.png" alt="cloud image" class="lowercloud">
+            <img src="asset/mountain.png" alt="mountain image" class="mountain">
+        </section>
+        
+        <main>
+            <section class="helloSection">
+                <img src="asset/programmer.png" alt="programmer image">
+                <h2>Hello.</h2>
+                <p>I am a Web Developer.And I ❤️ to code</p>
+            </section>
+            <hr>
+            <section class="skills">
+                <h2>My Skills.</h2>
+                <div class="designContainer">
+                    <div>
+                        <h5>Design & Development</h5>
+                        <p>
+                            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis illum autem harum molestiae necessitatibus impedit placeat, rem consectetur provident. <br>
+                            Ex laudantium odit fugit quo aliquam corporis nulla quaerat quas incidunt?
+                        </p>
+                    </div>
+                    <img src="asset/development.gif" alt="Developer GIF" class="developGIF">
+                </div>
+                <div class="debugContainer">
+                    <img src="asset/debug.gif" alt="Debbuging GIF" class="debugGIF">
+                    <div>
+                        <h5>Debugging</h5>
+                        <p>
+                            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis illum autem harum molestiae necessitatibus impedit placeat, rem consectetur provident. Ex laudantium odit fugit quo aliquam corporis nulla quaerat quas incidunt?
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <hr>
+            <section class="getInTouch">
+                <h2>Get In Touch</h2>
+                <h5>If you love coding as much as I do.</h5>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci consectetur quisquam deleniti, molestiae reiciendis atque hic blanditiis suscipit voluptates harum ducimus, rerum alias! Quos cum, sequi molestiae itaque id sunt!
+                </p>
+                <input type="submit" value="CONTACT ME">
+            </section>
+        </main>
+
+        <footer>
+            <ul>
+                <li>LinkedIn</li>
+                <li>Twitter</li>
+                <li>Website</li>
+            </ul>
+            <p>© DevClub</p>
+        </footer>
     </body>
 </html>

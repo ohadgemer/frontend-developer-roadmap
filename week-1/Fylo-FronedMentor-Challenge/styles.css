@@ -1,0 +1,219 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background: hsl(229, 57%, 11%) url(assets/bg-desktop.png) no-repeat center bottom / 100% 50%;
+    /* Centering content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Making both floating sections align on the X-axis on the bottom */
+.floating-sections{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 32px;
+}
+
+/* ################ */
+/* # Fylo Section #*/
+/* ################ */
+.fylo{
+    background-color: hsl(228, 56%, 26%);
+    display: inline-block;
+    padding: 35px 120px 35px 35px;
+    border-radius: 10px 80px 10px 10px;
+}
+
+.logo{
+    width: 8em;
+}
+
+ul{
+    padding: 10px 0px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+li {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(229, 57%, 11%);
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.icon{
+    transform: scale(0.9);
+}
+
+
+
+/* ####################### */
+/* #   Storage Section   # */
+/* ####################### */
+.storage {
+    /* position = relative to set the data container absolute to storage */
+    position : relative;
+    display: inline-block;
+    background-color: hsl(228, 56%, 26%);
+    padding: 40px;
+    border-radius: 10px;
+    /* Setting container size */
+    width: 450px;
+    height: 60px;
+    /* Making content appear in the middle */
+    padding-bottom: 65px;
+    padding-top: 20px;
+}
+
+p {
+    color: hsl(231, 9%, 70%);
+    font: 400 13px 'Raleway';
+}
+
+p span{
+    color: white;
+    font-weight: bold;
+}
+
+.data-container{
+    display: inline-block;
+    position: absolute;
+    right: 35px;
+    top: -40px;
+    background-color: white;
+    padding: 3px 20px;
+    border-radius: 8px 8px 0px 8px;
+}
+
+/* Trinagular corner */
+.data-container::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    border-top: 20px solid white;
+    border-left: 20px solid transparent;
+}
+
+span.data{
+    color: black;
+    font-weight: 900;
+    font-size: 35px;
+    padding-right: 8px;
+    /* Making the font thicker */
+    -webkit-text-stroke: 1.3px black;     
+    paint-order: stroke fill;
+}
+
+.data-container p {
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: bolder;
+    color: rgb(144, 143, 143);
+    letter-spacing: 0.15em;
+    /* Making the font thicker */
+    -webkit-text-stroke: 0.3px;     
+    paint-order: stroke fill;
+}
+
+.used-data-container{
+    background: hsl(230, 41%, 17%);
+    height: 20px;
+    border-radius: 10px;
+    margin: auto;
+    padding: 2px 3px;
+    box-sizing: border-box;
+    /* Removing leading line space to make filling sits in the middle along th Y-axis */
+    display: flex;
+    align-items: center;
+}
+
+
+.used-data-fill{
+    position: relative;
+    background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+    width: 75%;
+    height: 88%;
+    border-radius: 8px;
+}
+
+/* White circle in the data bar */
+.used-data-fill::after{
+    content: "";
+    position: absolute;
+    background-color:white;
+    
+    transform: translateY(-50%);
+    top: 50%;
+    right: 0.5%;
+    
+    width: 3%;
+    height: 75%;
+    border-radius: 50%;
+}
+
+/* Setting the space between 0 to 1000GB */
+.data-values{
+    display: flex;
+    justify-content: space-between;
+}
+
+.data-values p{
+    color:rgb(196, 196, 196);
+    font-weight: bold;
+    font-size: 10px;
+}
+
+
+/* ####################### */
+/* # Display for Mobiles # */
+/* ####################### */
+@media screen and (max-width: 600px) {
+    body{
+        margin: 0;
+        min-height: 100vh;
+        background: hsl(229, 57%, 11%) url(assets/bg-mobile.png) no-repeat center bottom / cover;
+    }
+
+    .floating-sections{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 80%;
+    }
+
+    .fylo{
+        padding: 25px 120px 35px 25px;
+
+    }
+
+    .storage{
+        width: 75%;
+    }
+
+    .data-container{
+        right: auto;
+        top: auto;
+        left: 50%;
+        bottom: -50%;
+        transform: translateY(-50%) translateX(-50%);
+        border-radius: 8px;
+    }
+
+    .data-container::after{
+        border: transparent;
+    }
+    
+    .used-data-fill::after{
+        right: 1%;
+        width: 6%;
+    }
+}
